@@ -40,7 +40,7 @@ export interface CVData {
   }[];
   certifications: { name: string; issuer: string; year?: string }[];
   interests: string[];
-  projects: { label: string; title: string; message: string };
+  projects: { message: string };
   contact: { headline: string; body: string; openTo?: string };
 }
 
@@ -208,8 +208,6 @@ export const cv: CVData = {
     'Cooking',
   ],
   projects: {
-    label: 'Projects',
-    title: 'Experiments & side builds',
     message: 'Coming soon…',
   },
   contact: {
