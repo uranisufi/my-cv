@@ -1,0 +1,16 @@
+---
+import { cv } from '../content/cv';
+import FadeIn from './FadeIn.astro';
+---
+
+<section id="projects" class="section-block projects" aria-labelledby="projects-heading">
+  <div class="container">
+    <FadeIn>
+      <p class="section-label">{cv.projects.label}</p>
+      <h2 id="projects-heading" class="section-title">{cv.projects.title}</h2>
+      <p class="projects__message">{cv.projects.message}</p>
+    </FadeIn>
+  </div>
+</section>
+
+<hr class="section-divider" />

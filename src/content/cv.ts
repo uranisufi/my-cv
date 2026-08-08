@@ -40,19 +40,20 @@ export interface CVData {
   }[];
   certifications: { name: string; issuer: string; year?: string }[];
   interests: string[];
+  projects: { label: string; title: string; message: string };
   contact: { headline: string; body: string; openTo?: string };
 }
 
 export const cv: CVData = {
   meta: {
-    title: 'Uran Isufi — Senior SDET / QA Engineer',
+    title: 'Uran Isufi — Quality Engineering Consultant',
     description:
       'Senior SDET Consultant helping organizations ship software faster and confidently through test automation, CI/CD, and AI-driven quality engineering.',
     url: 'https://uranisufi.space/',
   },
   person: {
     name: 'Uran Isufi',
-    title: 'Senior SDET Consultant · QA Engineer',
+    title: 'Quality Engineering Consultant',
     location: 'Prishtina, Kosovo',
     email: 'uranisufi25@gmail.com',
     linkedin: 'https://www.linkedin.com/in/uran-isufi',
@@ -206,6 +207,11 @@ export const cv: CVData = {
     'Tennis',
     'Cooking',
   ],
+  projects: {
+    label: 'Projects',
+    title: 'Experiments & side builds',
+    message: 'Coming soon…',
+  },
   contact: {
     headline: "Let's talk.",
     body: 'Working on a product where quality, automation, or AI-driven testing matters? I would like to hear about it.',

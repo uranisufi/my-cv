@@ -1,0 +1,14 @@
+.projects__message {
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  font-style: italic;
+  color: var(--color-text-muted);
+  margin: 0;
+  max-width: 24rem;
+}
+
+@media (min-width: 768px) {
+  .projects__message {
+    font-size: var(--text-3xl);
+  }
+}
