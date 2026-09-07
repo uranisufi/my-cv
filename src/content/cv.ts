@@ -117,7 +117,7 @@ export const cv: CVData = {
         heading: 'Achieved 🎯',
         items: [
           'Cypress automation suite in CI',
-          '95% test coverage on web',
+          'More than 80% automated test coverage on web',
           'Documented release plans for web and mobile',
           'SVEA Solar released in all of the countries planned',
         ],
