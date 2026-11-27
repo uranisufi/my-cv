@@ -40,7 +40,10 @@ export interface CVData {
   }[];
   certifications: { name: string; issuer: string; year?: string }[];
   interests: string[];
-  projects: { message: string };
+  projects: {
+    message: string;
+    items: { name: string; url: string; role: string; description: string; tags: string[] }[];
+  };
   contact: { headline: string; body: string; openTo?: string };
 }
 
@@ -209,6 +212,16 @@ export const cv: CVData = {
   ],
   projects: {
     message: 'Coming soon…',
+    items: [
+      {
+        name: 'Bredhi',
+        url: 'https://bredhi.com/',
+        role: 'Product & Business',
+        description:
+          'A price comparison platform for tech in Kosovo — discover, compare, and track prices across the country’s top tech stores to find the cheapest and most convenient option. I help build it from a product and business perspective: shaping features like store browsing, daily top deals, and seasonal campaigns, and aligning what gets built with what shoppers and stores need.',
+        tags: ['Product Strategy', 'Business Development', 'E-commerce', 'Price Comparison'],
+      },
+    ],
   },
   contact: {
     headline: "Let's talk.",

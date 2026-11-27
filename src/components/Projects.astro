@@ -7,6 +7,26 @@ import FadeIn from './FadeIn.astro';
   <div class="container">
     <FadeIn>
       <h2 id="projects-heading" class="projects__message">{cv.projects.message}</h2>
+      <ul class="projects__list">
+        {
+          cv.projects.items.map((project) => (
+            <li class="project">
+              <div class="project__header">
+                <h3 class="project__name">
+                  <a href={project.url} target="_blank" rel="noopener noreferrer">
+                    {project.name} <span aria-hidden="true">↗</span>
+                  </a>
+                </h3>
+                <span class="project__role">{project.role}</span>
+              </div>
+              <p class="project__description">{project.description}</p>
+              <div class="project__tags">
+                {project.tags.map((tag) => <span class="tag">{tag}</span>)}
+              </div>
+            </li>
+          ))
+        }
+      </ul>
     </FadeIn>
   </div>
 </section>

@@ -12,3 +12,60 @@
     font-size: var(--text-3xl);
   }
 }
+
+.projects__list {
+  list-style: none;
+  margin: var(--space-8) 0 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-6);
+}
+
+.project {
+  padding: var(--space-6);
+  background-color: var(--color-bg-elevated);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  max-width: 40rem;
+}
+
+.project__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-4);
+}
+
+.project__name {
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  margin: 0;
+}
+
+.project__name a {
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.project__name a:hover,
+.project__name a:focus-visible {
+  color: var(--color-accent);
+}
+
+.project__role {
+  font-size: var(--text-sm);
+  color: var(--color-accent);
+}
+
+.project__description {
+  margin: var(--space-3) 0 var(--space-4);
+  color: var(--color-text-muted);
+  line-height: var(--leading-normal);
+}
+
+.project__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
