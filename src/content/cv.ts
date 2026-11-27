@@ -42,7 +42,7 @@ export interface CVData {
   interests: string[];
   projects: {
     message: string;
-    items: { name: string; url: string; role: string; description: string; tags: string[] }[];
+    items: { name: string; url: string; logo?: string; role: string; description: string; tags: string[] }[];
   };
   contact: { headline: string; body: string; openTo?: string };
 }
@@ -211,11 +211,12 @@ export const cv: CVData = {
     'Cooking',
   ],
   projects: {
-    message: 'Coming soon…',
+    message: 'Things I’m building',
     items: [
       {
         name: 'Bredhi',
         url: 'https://bredhi.com/',
+        logo: 'images/bredhi-tree.svg',
         role: 'Product & Business',
         description:
           'A price comparison platform for tech in Kosovo — discover, compare, and track prices across the country’s top tech stores to find the cheapest and most convenient option. I help build it from a product and business perspective: shaping features like store browsing, daily top deals, and seasonal campaigns, and aligning what gets built with what shoppers and stores need.',

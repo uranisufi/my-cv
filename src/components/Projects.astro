@@ -6,7 +6,8 @@ import FadeIn from './FadeIn.astro';
 <section id="projects" class="section-block projects" aria-labelledby="projects-heading">
   <div class="container">
     <FadeIn>
-      <h2 id="projects-heading" class="projects__message">{cv.projects.message}</h2>
+      <p class="section-label">Projects</p>
+      <h2 id="projects-heading" class="section-title">{cv.projects.message}</h2>
       <ul class="projects__list">
         {
           cv.projects.items.map((project) => (
@@ -14,7 +15,10 @@ import FadeIn from './FadeIn.astro';
               <div class="project__header">
                 <h3 class="project__name">
                   <a href={project.url} target="_blank" rel="noopener noreferrer">
-                    {project.name} <span aria-hidden="true">↗</span>
+                    {project.logo && (
+                      <img class="project__logo" src={`${import.meta.env.BASE_URL}${project.logo}`} alt="" width="26" height="22" />
+                    )}
+                    {project.name}
                   </a>
                 </h3>
                 <span class="project__role">{project.role}</span>
