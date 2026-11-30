@@ -32,9 +32,6 @@ body {
   line-height: var(--leading-normal);
   color: var(--color-text);
   background-color: var(--color-bg);
-  background-image: var(--gradient-bg);
-  background-attachment: fixed;
-  min-height: 100vh;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -73,7 +70,7 @@ button:focus-visible {
   font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--color-warm);
+  color: var(--color-warm-text);
   margin-bottom: var(--space-3);
 }
 
@@ -90,6 +87,12 @@ button:focus-visible {
   .section-title {
     font-size: var(--text-4xl);
   }
+}
+
+.section-block,
+.hero {
+  background-color: var(--color-bg);
+  color: var(--color-text);
 }
 
 .section-block {
@@ -123,7 +126,6 @@ button:focus-visible {
 .btn-primary {
   background-color: var(--color-warm);
   color: var(--color-on-warm);
-  box-shadow: 0 0.5rem 1.5rem -0.5rem rgba(232, 135, 95, 0.55);
 }
 
 .btn-primary:hover {

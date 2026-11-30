@@ -3,22 +3,11 @@
   top: 0;
   z-index: 100;
   height: var(--nav-height);
-  background: linear-gradient(90deg, rgba(16, 30, 56, 0.85), rgba(26, 48, 86, 0.85));
-  backdrop-filter: blur(12px);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
-  box-shadow: 0 0.75rem 2rem -1rem rgba(0, 0, 0, 0.7);
-}
-
-/* Thin blue → orange line along the bottom of the nav */
-.nav::after {
-  content: '';
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: -1px;
-  height: 2px;
-  background: linear-gradient(90deg, transparent, var(--color-accent) 30%, var(--color-warm) 70%, transparent);
-  opacity: 0.7;
+  background-color: rgba(0, 0, 0, 0.88);
+  backdrop-filter: saturate(180%) blur(20px);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  color: var(--color-text);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 .nav__inner {

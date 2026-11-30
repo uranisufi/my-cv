@@ -58,3 +58,9 @@
   border-top: 1px solid var(--color-border);
   margin: 0;
 }
+
+/* No divider needed where a black section meets a white one */
+.section-divider:has(+ .theme-dark),
+.theme-dark + .section-divider {
+  display: none;
+}
