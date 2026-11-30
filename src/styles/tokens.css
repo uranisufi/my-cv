@@ -1,16 +1,32 @@
 :root {
-  /* Colors — cool slate editorial palette */
-  --color-bg: #f7f6f3;
-  --color-bg-elevated: #ffffff;
-  --color-bg-muted: #eeede8;
-  --color-text: #1a1a1a;
-  --color-text-muted: #5c5c5c;
-  --color-text-subtle: #8a8a8a;
-  --color-border: #dddcd6;
-  --color-border-strong: #c4c3bc;
-  --color-accent: #1a5f9e;
-  --color-accent-hover: #134a7d;
-  --color-accent-muted: #e8f2fa;
+  /* Colors — dark blue palette */
+  color-scheme: dark;
+  --color-bg: #070d1c;
+  --color-bg-elevated: rgba(255, 255, 255, 0.04);
+  --color-bg-muted: rgba(255, 255, 255, 0.07);
+  --color-text: #f3f6fb;
+  --color-text-muted: #c5d0e0;
+  --color-text-subtle: #93a3bb;
+  --color-border: rgba(255, 255, 255, 0.1);
+  --color-border-strong: rgba(255, 255, 255, 0.2);
+  --color-accent: #6aa8ff;
+  --color-accent-hover: #9cc5ff;
+  --color-accent-muted: rgba(106, 168, 255, 0.14);
+  --color-on-accent: #06101f;
+
+  /* Warm accent — Claude-style orange, used sparingly for life */
+  --color-warm: #e8875f;
+  --color-warm-hover: #f2a07d;
+  --color-on-warm: #1f0e06;
+  --color-warm-glow: rgba(232, 135, 95, 0.1);
+
+  /* Background gradient: dark on the left → lighter on the right */
+  --gradient-start: #03060f;
+  --gradient-mid: #0a1830;
+  --gradient-end: #16345e;
+  --gradient-bg:
+    radial-gradient(50rem 30rem at 100% 100%, var(--color-warm-glow), transparent 70%),
+    linear-gradient(90deg, var(--gradient-start) 0%, var(--gradient-mid) 50%, var(--gradient-end) 100%);
 
   /* Typography */
   --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
@@ -62,4 +78,38 @@
   --duration-fast: 150ms;
   --duration-normal: 300ms;
   --duration-slow: 600ms;
+}
+
+/*
+ * Gradient presets — set data-theme on <html> in BaseLayout.astro to try one.
+ * No data-theme = "midnight" (black → navy → blue).
+ */
+[data-theme='ocean'] {
+  /* black → deep navy → teal-blue */
+  --gradient-start: #02070d;
+  --gradient-mid: #0a1f33;
+  --gradient-end: #0f4a5e;
+  --color-accent: #4fd1e0;
+  --color-accent-hover: #8be4ee;
+  --color-accent-muted: rgba(79, 209, 224, 0.14);
+}
+
+[data-theme='indigo'] {
+  /* black → navy → indigo */
+  --gradient-start: #04050f;
+  --gradient-mid: #0f1638;
+  --gradient-end: #2a2a6e;
+  --color-accent: #8ea2ff;
+  --color-accent-hover: #b6c3ff;
+  --color-accent-muted: rgba(142, 162, 255, 0.14);
+}
+
+[data-theme='steel'] {
+  /* charcoal → slate → steel blue (most corporate) */
+  --gradient-start: #0b0d12;
+  --gradient-mid: #1a2230;
+  --gradient-end: #2f4560;
+  --color-accent: #7fb2e5;
+  --color-accent-hover: #a9cbee;
+  --color-accent-muted: rgba(127, 178, 229, 0.14);
 }
